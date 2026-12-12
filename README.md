@@ -1,4 +1,4 @@
-[![forthebadge](https://forthebadge.com/images/badges/built-with-love.svg)](https://forthebadge.com)
+![built-with-love](public/built-with-love.svg)
 
 # Awesome LaTeX Packages 😎
 
